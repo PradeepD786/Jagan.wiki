@@ -1,0 +1,3 @@
+Welcome to the Jagan wiki!
+I have an idea of building an card idea like the starbucks card and i have the features to add for the tea shop and some of branded business for the people who use there daily epenses to pay through the card and if they use the they can get the rewards and coupon and offers and should build the app for this card and the card should be added bank deatails and UPI .
+Exampel : If one person drinks 2 coffees a day it cost around 30rupees and for one month it will be 900rp and if they use the card if they add money to the card 900rp and pay to the shop at one shot and the person can drink  3 coffes for one day and they will get the rewards and coupens and like that they will be some other thinks for the daild use products and the things , 
